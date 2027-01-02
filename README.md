@@ -1,104 +1,79 @@
 <div align="center">
-  <img src="https://github.com/user-attachments/assets/b553807e-9303-4719-9240-0c9180306a89" width="100%" style="border-radius: 4px; filter: contrast(1.1) brightness(0.9);" alt="Gothic Banner" />
-  
+  <img src="https://github.com/user-attachments/assets/b553807e-9303-4719-9240-0c9180306a89" width="100%" alt="Gothic Banner" />
+
   <br/><br/>
 
   <a href="https://github.com/Jeicrow">
-    <img src="https://readme-typing-svg.herokuapp.com/?font=Cinzel&size=32&center=true&vCenter=true&width=700&height=70&duration=4000&lines=Welcome+to+my+Digital+Crypt...;I'm+Jeicrow;Coding+in+Deep+Shadows...;Arch+Linux+Enthusiast+🕸️" alt="Gothic Intro" />
+    <img src="https://readme-typing-svg.herokuapp.com/?font=Cinzel&weight=600&size=24&duration=3500&pause=1000&color=E6EDF3&center=true&vCenter=true&width=650&height=55&lines=Jeison+V%C3%A1squez+%7C+Jeicrow;Full+Stack+Software+Engineer;Clean+Architecture+%26+Minimalism;Arch+Linux+%26+Open+Source+Enthusiast" alt="Typing Intro" />
   </a>
 
   <p align="center">
-    <a href="mailto:jeisonr.vasquez@gmail.com" target="_blank">
-      <img src="https://skillicons.dev/icons?i=gmail&theme=dark" height="38" alt="Email"/>
+    <a href="mailto:jeisonr.vasquez@gmail.com">
+      <img src="https://img.shields.io/badge/Email-0D1117?style=for-the-badge&logo=gmail&logoColor=DC2626" alt="Email" />
     </a>
-    &nbsp;
     <a href="https://linkedin.com/in/jeison-vasquez" target="_blank">
-      <img src="https://skillicons.dev/icons?i=linkedin&theme=dark" height="38" alt="LinkedIn"/>
+      <img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=DC2626" alt="LinkedIn" />
     </a>
-    &nbsp;
-    <a href="https://discord.com/users/jeicrow" target="_blank">
-      <img src="https://skillicons.dev/icons?i=discord&theme=dark" height="38" alt="Discord"/>
+    <a href="https://discord.com/users/TU_ID_NUMERICO" target="_blank">
+      <img src="https://img.shields.io/badge/Discord-0D1117?style=for-the-badge&logo=discord&logoColor=DC2626" alt="Discord" />
     </a>
-    &nbsp;
-    <a href="https://instagram.com/jeicrow" target="_blank">
-      <img src="https://skillicons.dev/icons?i=instagram&theme=dark" height="38" alt="Instagram"/>
+    <a href="https://instagram.com/jeicrow.mork" target="_blank">
+      <img src="https://img.shields.io/badge/Instagram-0D1117?style=for-the-badge&logo=instagram&logoColor=DC2626" alt="Instagram" />
     </a>
-    &nbsp;
   </p>
-  
-  <img src="https://komarev.com/ghpvc/?username=Jeicrow&style=flat-square&color=8a0303&label=LOST+SOULS" alt="Profile Views" />
+
+  <img src="https://komarev.com/ghpvc/?username=Jeicrow&style=flat-square&color=991B1B&label=PROFILE+VIEWS" alt="Profile Views" />
 </div>
 
-<br/>
+---
 
-
-### 🕯️ About Me
+### ✦ About Me
 
 > *"In the deep shadows and brilliant highlights..."*
 
-Greetings. I am **Jeison**, a 28-year-old developer forging my path in **Computer Engineering** at UCM. 
+I'm **Jeison Vásquez**, a **Computer Engineer** (Universidad Católica del Maule) and **Full Stack Developer** focused on building reliable web applications with clean architecture and thoughtful design.
 
-My code exists between the darkness of the backend and the light of the frontend. I specialize in clean software architecture, always seeking the perfect balance between aesthetics and performance.
+* **Full Stack Development:** End-to-end engineering — from relational databases and REST APIs to responsive frontends and PWAs.
+* **Engineering Philosophy:** Daily **Arch Linux** user driven by minimalism, system control, and performance.
+* **Collaboration:** Open to software engineering roles, freelance projects, and technical collaborations.
 
-🐧 **The Philosophy:** As an **Arch Linux** user, I believe in total control and minimalism. *"Do it yourself, or fade away."*
+---
 
-<br/>
-
-<div align="center">
-  <img src="https://user-images.githubusercontent.com/30636259/137604471-f529f7e8-0388-43d9-a477-805177a66c4d.png" width="100%" style="opacity: 0.5;" />
-</div>
-
-### 🔮 The Grimoire (Tech Stack)
+### ✦ Tech Stack
 
 <div align="center">
 
+**Languages**
 <br/>
-
-**Core Languages**
-<br/>
-<a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=cs,java,python,go,js,php&theme=dark&perline=6" alt="Languages" />
-</a>
+<img src="https://skillicons.dev/icons?i=ts,js,cs,java,python,go,php&theme=dark&perline=7" alt="Languages" />
 
 <br/><br/>
 
 **Frameworks & Libraries**
 <br/>
-<a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=dotnet,unity,bootstrap,jquery,opencv&theme=dark&perline=5" alt="Frameworks" />
-</a>
+<img src="https://skillicons.dev/icons?i=angular,nodejs,express,dotnet,tailwind,sequelize,unity,opencv&theme=dark&perline=8" alt="Frameworks and Libraries" />
 
 <br/><br/>
 
-**Infrastructure & Tools**
+**Databases, Cloud & Systems**
 <br/>
-<a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=aws,gcp,git,linux,arch,neovim&theme=dark&perline=6" alt="Tools" />
-</a>
+<img src="https://skillicons.dev/icons?i=postgres,mysql,aws,gcp,git,linux,arch,neovim&theme=dark&perline=8" alt="Databases, Cloud and Systems" />
 
 </div>
 
-<br/>
+---
 
+### ✦ GitHub Analytics
 
-### 🩸 Vital Statistics
-
-<div align="center">
-  <table>
-    <tr>
-      <td align="center">
-        <a href="https://github.com/Jeicrow">
-          <img src="https://github-readme-stats.vercel.app/api?username=Jeicrow&hide_border=true&include_all_commits=true&count_private=true&show_icons=true&bg_color=050505&title_color=bd0000&icon_color=bd0000&text_color=c9d1d9" height="170" alt="GitHub Stats" />
-        </a>
-      </td>
-      <td align="center">
-        <a href="https://github.com/Jeicrow">
-          <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jeicrow&hide_border=true&layout=compact&langs_count=6&bg_color=050505&title_color=bd0000&icon_color=bd0000&text_color=c9d1d9" height="170" alt="Top Languages" />
-        </a>
-      </td>
-    </tr>
-  </table>
-</div>
+<p align="center">
+  <a href="https://github.com/Jeicrow">
+    <img src="https://github-readme-stats.vercel.app/api?username=Jeicrow&show_icons=true&include_all_commits=true&count_private=true&bg_color=0D1117&border_color=30363D&title_color=DC2626&icon_color=DC2626&text_color=C9D1D9" height="165" alt="GitHub Stats" />
+  </a>
+  &nbsp;
+  <a href="https://github.com/Jeicrow">
+    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jeicrow&layout=compact&langs_count=6&bg_color=0D1117&border_color=30363D&title_color=DC2626&icon_color=DC2626&text_color=C9D1D9" height="165" alt="Top Languages" />
+  </a>
+</p>
 
 <br/>
 
@@ -106,13 +81,12 @@ My code exists between the darkness of the backend and the light of the frontend
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Jeicrow/Jeicrow/output/github-contribution-grid-snake-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Jeicrow/Jeicrow/output/github-contribution-grid-snake.svg" />
-    <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/Jeicrow/Jeicrow/output/github-contribution-grid-snake.svg" width="100%" style="opacity: 0.8;" />
+    <img alt="GitHub contribution grid snake animation" src="https://raw.githubusercontent.com/Jeicrow/Jeicrow/output/github-contribution-grid-snake.svg" width="100%" />
   </picture>
 </div>
 
 ---
 
 <div align="center">
-  <br/>
-  <img src="https://readme-typing-svg.herokuapp.com/?font=Cinzel&size=20&center=true&vCenter=true&width=500&height=50&duration=4000&lines=Thanks+for+visiting...;See+you+in+LinkedIn." alt="Footer" />
+  <img src="https://readme-typing-svg.herokuapp.com/?font=Cinzel&size=18&duration=3500&pause=1000&color=C9D1D9&center=true&vCenter=true&width=500&height=45&lines=Thanks+for+stopping+by.;Let's+connect+on+LinkedIn." alt="Footer" />
 </div>
